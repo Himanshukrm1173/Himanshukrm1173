@@ -15,6 +15,14 @@
 
 ---
 
+## Featured project · API Key Tester
+
+I built a public tool for checking AI provider capabilities and custom HTTPS requests. It supports cURL import, per-test cost confirmation, and JSON reports with credential redaction.
+
+**28 listed providers · 21 with selectable tests · 69 selectable checks** as of 29 December 2026.
+
+[Live demo](https://api-tester-navy.vercel.app/) · [Source code](https://github.com/Himanshukrm1173/API-Tester) · [Custom API](https://api-tester-navy.vercel.app/custom) · [Privacy](https://api-tester-navy.vercel.app/privacy) · [Tests](https://github.com/Himanshukrm1173/API-Tester/tree/main/tests)
+
 ## 🛠️ Tech Stack
 
 ### Languages
